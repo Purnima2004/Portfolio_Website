@@ -1,4 +1,4 @@
-# Purnima Sahoo — Portfolio
+# Purnima Sahoo - Portfolio
 Personal portfolio of **Purnima Sahoo**, an AI/ML Engineer. The site is a single-page experience covering work, skills, projects, education, and contact.
 
 **Live repo:** [github.com/Purnima2004/Portfolio_Website](https://github.com/Purnima2004/Portfolio_Website)
