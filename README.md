@@ -33,7 +33,3 @@ npm run build
 npm run preview
 ```
 
-Contact
-Email: purnimajagganathsahoo@gmail.com
-LinkedIn: purnima-sahoo-61a566252
-GitHub: Purnima2004
