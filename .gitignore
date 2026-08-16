@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.vscode/*
+!.vscode/extensions.json
+Purnima_Portfolio_Cursor_Spec.md
+Purnima_Sahoo_Resume.md
+.vercel
