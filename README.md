@@ -1,6 +1,8 @@
 # Purnima Sahoo — Portfolio
 Personal portfolio of **Purnima Sahoo**, an AI/ML Engineer. The site is a single-page experience covering work, skills, projects, education, and contact.
+
 **Live repo:** [github.com/Purnima2004/Portfolio_Website](https://github.com/Purnima2004/Portfolio_Website)
+
 ## What’s on the site
 - Hero with intro, CTAs, and portrait
 - About
@@ -10,6 +12,7 @@ Personal portfolio of **Purnima Sahoo**, an AI/ML Engineer. The site is a single
 - Education and achievements
 - Contact (email, GitHub, LinkedIn)
 Featured projects include PolicyPal, Catalyst, the multilingual voice assistant, Gemini Traffic Sentinel, Fake Profile Detection, FaceKey, and Auto ML Solution.
+
 ## Tech stack
 | Layer | Tools |
 | --- | --- |
@@ -19,6 +22,7 @@ Featured projects include PolicyPal, Catalyst, the multilingual voice assistant,
 | Motion | Framer Motion |
 | Icons | Lucide React, Simple Icons (skill logos) |
 No backend. Content lives in `src/data/portfolio.ts`.
+
 ## Run locally
 ```bash
 npm install
@@ -27,6 +31,8 @@ Open http://localhost:5173.
 
 npm run build
 npm run preview
+```
+
 Contact
 Email: purnimajagganathsahoo@gmail.com
 LinkedIn: purnima-sahoo-61a566252
