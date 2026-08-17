@@ -1,3 +1,7 @@
+import policyPalImage from "../Images_for_projects/PolicyPal.png";
+import catalystImage from "../Images_for_projects/Catalyst.png";
+import autoMlImage from "../Images_for_projects/AutoMl.png";
+
 export interface NavItem {
   label: string;
   href: string;
@@ -321,7 +325,7 @@ export const projects: Project[] = [
       "https://github.com/Purnima2004/PolicyPal-AI-Powered-Insurance-Assistant",
     live: "https://policypal-ai-powered-insurance-assistant.streamlit.app/",
     visual: "policypal",
-    image: "/projects/policypal.png",
+    image: policyPalImage,
   },
   {
     id: "catalyst",
@@ -343,7 +347,7 @@ export const projects: Project[] = [
     github: "https://github.com/Purnima2004/Catalyst-project",
     live: "https://catalyst-project-snowy.vercel.app",
     visual: "catalyst",
-    image: "/projects/catalyst.png",
+    image: catalystImage,
   },
   {
     id: "voice",
@@ -442,7 +446,7 @@ export const projects: Project[] = [
     github: "https://github.com/Purnima2004/AutoML-Solution",
     live: "https://automl-pro.streamlit.app/",
     visual: "automl",
-    image: "/projects/automl.png",
+    image: autoMlImage,
   },
 ];
 

@@ -26,12 +26,13 @@ export default function ProjectCard({
         style={{ scale: reduced ? 1 : scale }}
         className="glass-panel group relative flex max-h-[calc(100svh-7rem)] w-full flex-col overflow-hidden overflow-y-auto rounded-[28px] lg:grid lg:max-h-none lg:min-h-[80vh] lg:grid-cols-2 lg:items-stretch lg:overflow-hidden"
       >
-        <div className="project-media relative aspect-[16/10] max-h-[34vh] bg-black/40 lg:aspect-auto lg:max-h-none lg:min-h-[80vh]">
+        <div className="project-media relative flex h-[38vh] min-h-[240px] w-full items-center justify-center bg-[#0a0a0a] sm:h-[42vh] lg:h-full lg:min-h-[80vh]">
           {!broken ? (
             <img
               src={project.image}
               alt={`${project.title} project visual`}
               loading="lazy"
+              className="project-media-img"
               onError={() => setBroken(true)}
             />
           ) : (
@@ -39,7 +40,7 @@ export default function ProjectCard({
               <ProjectVisual visual={project.visual} />
             </div>
           )}
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
         </div>
 
         <div className="flex flex-1 flex-col justify-between p-6 sm:p-8 lg:p-10">

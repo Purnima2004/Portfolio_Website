@@ -229,20 +229,25 @@ body {
 }
 
 .project-media {
+  position: relative;
   overflow: hidden;
   isolation: isolate;
 }
 
+.project-media-img,
 .project-media img {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transform: scale(1.02);
-  transition: transform 0.7s cubic-bezier(0.25, 0.1, 0.25, 1);
+  object-fit: contain;
+  object-position: center;
 }
 
 .glass-card:hover .project-media img {
-  transform: scale(1.07);
+  transform: scale(1.04);
+  transition: transform 0.7s cubic-bezier(0.25, 0.1, 0.25, 1);
 }
 
 .grain {
